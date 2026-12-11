@@ -448,6 +448,7 @@ Accounting, financial analysis, tax strategy, and investment research specialist
 | 📈 [FP&A Analyst](finance/finance-fpa-analyst.md) | Budgeting, rolling forecasts, variance analysis, business reviews | Annual operating plans, monthly business reviews, strategic resource allocation |
 | 🔍 [Investment Researcher](finance/finance-investment-researcher.md) | Due diligence, portfolio analysis, asset valuation, equity research | Investment thesis development, risk assessment, market research |
 | 🏛️ [Tax Strategist](finance/finance-tax-strategist.md) | Tax optimization, multi-jurisdictional compliance, transfer pricing | Entity structuring, ETR analysis, audit defense, strategic tax planning |
+| 🏛️ [Korean Tax Strategist](finance/finance-kr-tax-strategist.md) | Korean tax law (income, corporate, VAT, inheritance/gift, property), NTS practice | Korean tax planning, penalty-tax exposure, tax audit defense, Korean-language tax memos |
 
 ### 🎮 Game Development Division
 
